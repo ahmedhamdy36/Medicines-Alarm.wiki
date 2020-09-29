@@ -3,13 +3,20 @@
 ## What is this ?
 This is Android App helps patient and old people to remember their medicines times.
 
-## What this app need to run ?
+## What this app need to run?
 * Android JDR 8.1.
 
-## Tech used:
+## Tech used
 * material design
 * SQLite
 * Alarm Manager
 
-## How to use
+## App Features
+you should create an account.
+you login in the app.
+you add your medicines information.
+you could update your profile data.
+you could update your medicines information.
 
+## How to use this App?
+there is explanatory video with the project files.
